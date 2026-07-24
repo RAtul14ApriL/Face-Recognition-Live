@@ -1,0 +1,5 @@
+{
+  "appId": "com.yourname.facerec",
+  "appName": "FaceRec",
+  "webDir": "dist"
+}

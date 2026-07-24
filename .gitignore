@@ -1,0 +1,22 @@
+# --- Python / Backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+*.pkl
+*.onnx
+.insightface/
+
+# --- Node / Frontend ---
+node_modules/
+dist/
+build/
+.env
+.env.local
+
+# --- iOS / Capacitor / IDEs ---
+.DS_Store
+.vscode/
+.idea/
+/frontend/ios/
